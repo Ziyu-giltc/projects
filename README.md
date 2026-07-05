@@ -1,2 +1,32 @@
 # projects
-Some of my projects which has deploykents.
+Here are my all projects. If you like, give me a star ❤️ 🌟.
+- mark-forge.netlify.app: A markdown editor with many kernels.
+- （🌟）ziyu-sh.netlify.app: My new personal website. Fun Simulator & Real Linux(Build by jor1k).
+- （🌟）vs-web.netlify.app: A web VSCode-like studio with 4 kernels. VFS Supports.
+- （🌟）nim-chat.space-z.ai: A Next.js AI Chat Website build with NVIDIA NIM.
+- fake-next-js-ai-template.pages.dev: A HTML project. A Next.js-like AI Chat Template.
+- go-game.netlify.app: A go game. Supports MCTS & HEUR AI.
+- api-playground.space-z.ai : AI API Playground. Build by Next.js.
+- ollama-cloud-playground.netlify.app: A Playground to test Ollama cloud API.
+- group-ai-chat.netlify.app: A AI Group Web Chat App.
+- group-ai-chat.pages.dev: Be the same as the above.
+- ziyu-ai-chat.pages.dev: My first AI Chat Website.
+- multicore-editor.netlify.app: An online code editor with 4 kernels(An old version of vs-web.netlify.app)
+- zi-yu.netlify.app: The previous personal website.
+- ziyu-2v6.pages.dev: Be the same as the above.
+- tempmail-p.pages.dev: Fake tempmail simulator.
+- codeextractor.netlify.app: Code Extractor(Airbnb-like UI).
+- nextgithub.netlify.app: A next UI of GitHub(No).
+- lipsum2026.netlify.app: Online tool to create Lorem Ipsum.
+- simple-claude.netlify.app: Clone Claude UI(Simple).
+- clone-claude.netlify.app: Clone Claude UI(Full Version).
+- ziyu-scoreboard.netlify.app: Online Exam Scoreborad with mock data.
+- awesome-virus-scanner-and-sandbox.netlify.app: Online virus scanner & sandbox collection.
+- joesandbox-report.netlify.app: I deploy a report of joesandbox. Just a preview.
+- （🌟）pvz-travel.netlify.app: A full PVZ fan-made game.
+- c-o-d-e-x.netlify.app: Online Code Renderer. Many styles.
+- codeextractor-old.netlify.app: Old version of codeextractor.netlify.app.
+- rainos.netlify.app: An old WebOS, too old to see.
+- awesome-md-editors-online.netlify.app: Online markdown editors collection.
+- ziyu-md-editor.netlify.app: First project. Simple online markdown editor(GFM & ABC supports)
+
